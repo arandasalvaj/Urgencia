@@ -1,0 +1,1177 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Formularios_Solicitario
+</name>
+</assembly>
+<members>
+<member name="T:Solicitario.My.Resources.Resources">
+<summary>
+  Clase de recurso fuertemente tipado, para buscar cadenas traducidas, etc.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.ResourceManager">
+<summary>
+  Devuelve la instancia de ResourceManager almacenada en caché utilizada por esta clase.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.Culture">
+<summary>
+  Reemplaza la propiedad CurrentUICulture del subproceso actual para todas las
+  búsquedas de recursos mediante esta clase de recurso fuertemente tipado.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.basurero">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.basureroGris">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.basureroRojo">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.boton_plomo">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.boton_plomo1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.boton_verde">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.boton_verde1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.botonpeditarplomo">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.botonpeditarverde">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.BotonUrg">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.BotonUrgDes">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_aceptar_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_aceptar_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_Actualizar_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_Actualizar_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_agregarPaciente">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_borrar_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_borrar_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_cerrarFormulario">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_eliminar_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_eliminar_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_Epicrisis_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_Epicrisis_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_evolucion_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_evolucion_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_grabar_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_grabar_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_imprimir_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_imprimir_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_imprimir_todos_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_imprimir_todos_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_laboratorio_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_laboratorio_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_oncologia_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_oncologia_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_paciente_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_paciente_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_receta">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_receta_bn">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_receta_bn1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_receta_bn11">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_receta_bn2">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_retroceso_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_retroceso_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_salir_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_salir_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_sic_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_sic_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_vademecum_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_vademecum_s">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btn_video_e">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnAgregar">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnAntecedentes">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnCitacion">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnCoa">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnComite">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnContraReferencia">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnDau">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnEliminarGris">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnEpisodios">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnEpisodiosGes">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnFaltaIndicacion">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnGes">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnHistorial">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnHospitalizacion">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnImagenologia">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnLaboratorio">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnNomina">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnPabellon">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnPatologia">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnProcedimiento">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnReceta">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnSolicitudes">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnVerCitacion">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.btnVerReceta">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.buscar1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.buscar2">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.button_304223_960_720__1_">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.chat_closeMenu">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.Chat_Connected">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.chat_DefaultBackground">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.Chat_Disconnected">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.Chat_idle">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.chat_menu">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.chat_message">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.chat_revisar">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.conexion">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.doctor">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.eliminar_tiny">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.file_20151125101006">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.fondo_cone1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.fondo_cone2">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.fondo_cone3">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.fondo_cone4">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.fondo4">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.form">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.frm_conexion">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.HELP2">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.historic">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.historico">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.historico_off">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.hra">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.icon_print">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.imprimir">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.Isotipo">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.Isotipo_grande">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.itemCariograma">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.itemDocumentos">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.itemFichaHistorica">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.itemImagen">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.Laboratorio_Informatico">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.Logo_1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.logoHRAB">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.logoHRAR">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.mano800x600">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.more_info_off">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.more_info_on">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.nuevorojoV2">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.paciente">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.receta">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.rinoceronte">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.rinoceronte3_A">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.rinoceronte4_A">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.rinoceronteCorriendo">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.siclope">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.siclope_ant">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.siclope1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.sitioHospital">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.slide1_img">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.slide2_img">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.solicitudContraRef">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.solicitudGes">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.solicitudGes1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.solicitudVacia">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.temp">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.tigre1_A">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.timbreDH">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.timbreDH1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.timbreDHCalama">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.timbreDHCalama1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.timbreGes">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.timbreGes2">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.tooltip">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:Solicitario.My.Resources.Resources.tooltip1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="M:Solicitario.Clases.Compartido.ClsControlador.GetPlantillaExamenLaboratorio(System.String)">
+ <summary>
+ recupera plantilla con examenes de laboratorio
+ </summary>
+ <param name="codigoEspecialidad"></param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.Clases.Compartido.ClsControlador.ActualizarSolicitudCentroApolloLentesItem(Solicitario.CLS_RecetaLentes)">
+ <summary>
+ Actualiza una receta de lentes
+ </summary>
+ <param name="receta"></param>
+</member>
+<member name="M:Solicitario.Clases.Compartido.ClsControlador.ActualizarFarmacosRecetaOftalmologicaEnFarmacia(System.String,System.String,System.String,System.String)">
+ <summary>
+ Actualiza una receta de lentes en farmacia
+ </summary>
+ <param name="idSolicitud"></param>
+ <param name="codigoLentesLejos"></param>
+ <param name="codigoLentesCerca"></param>
+ <param name="fechaDigitacion"></param>
+</member>
+<member name="M:Solicitario.Clases.Compartido.ClsControlador.ObtenerTiposDeLentes">
+ <summary>
+ Obtiene los tipos de
+ lentes para las
+ recetas oftalmológicas
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:Solicitario.Clases.Compartido.ClsControlador.ValidarCambioActivo(System.String)">
+ <summary>
+ Valida si un cambio aún tiene
+ vigencia como activo
+ </summary>
+ <param name="fechaPublicacion"></param>
+ <returns></returns>
+</member>
+<member name="F:Solicitario.FrmTimbre._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.ConsentimientoBancoSangre._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.ControlesUsuario.Farmacia.RecetaCerrada._cabeceraReceta">
+ <summary>
+ Datos correspondiente a los datos principales de una receta.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.ControlesUsuario.Farmacia.RecetaCerrada._listaComboFraccion">
+ <summary>
+ Lista de combo de fracciones
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.ControlesUsuario.Imagenologia.UcVisorImagenes._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.ControlesUsuario.Imagenologia.SolicitudRayos._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.ControlesUsuario.Imagenologia.SolicitudRayos.EliminarExamenRayoSeleccionado">
+ <summary>
+ Elimina el exámen de rayos actual seleccionado.
+ No elimina en base de datos hasta que el usuario graba la solicitud.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.ControlesUsuario.Imagenologia.SolicitudRayos.LimpiarFormulario">
+ <summary>
+ Limpia el formulario
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.ControlesUsuario.Imagenologia.SolicitudRayos.ValidarAgregadoExamenRayo(System.Windows.Forms.DataGridView,System.Int32)">
+ <summary>
+ Valida que el ingreso a la grilla de procedimientos actuales sea valida.
+ No deben existir dos exámenes con el mismo código.
+ </summary>
+ <param name="sender"></param>
+ <param name="indiceElementoAgregado"></param>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.ControlesUsuario.Imagenologia.SolicitudRayos.AgregarOQuitarExamenDesdeRecurrentes(Solicitario.Clases_Generales.ClsCombo,System.Windows.Forms.CheckState)">
+ <summary>
+ Agrega o elimina el procedimiento recurrente a los procedimientos solicitados.
+ </summary>
+ <param name="combo">Combo al que se le hizo check o uncheck</param>
+ <param name="checkeado">Si fue checkeado o uncheked</param>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_EvaNutri_Ini_Meta._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_RecetaLentes._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UC_RecetaLentes.DatosCompletos">
+ <summary>
+ Valida que todos los campos obligatorios
+ fueron ingresados
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:Solicitario.UC_RecetaLentes.EsValidoEsferaCilindro(System.String)">
+ <summary>
+ Valida que los datos ingresados en los campos Esfera y Cilindro cumplan con el formato.
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:Solicitario.UC_RecetaLentes.EstaEscribiendoEsferaCilindro(System.String)">
+ <summary>
+ Valida que los datos ingresados en los campos Esfera y Cilindro están incompletos porque se está escribiendo.
+ </summary>
+ <returns></returns>
+</member>
+<member name="M:Solicitario.UC_Pabellon.LimpiarFormulario">
+ <summary>
+ Limpia el formulario
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_FarmacoUsoOcasional._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_SolicitudProtesis._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ConstanciaGes._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_GesCierre._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_GesExecpcion._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_IPDGes._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_MedicamentosRestringidos._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="T:Solicitario.SolicitudInterconsulta">
+ <summary>
+ 
+ </summary>
+ <remarks></remarks>
+ 
+</member>
+<member name="F:Solicitario.SolicitudInterconsulta._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_Traslado._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_Consentimiento._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_GestionPreQx._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_Procedimiento._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UC_Procedimiento.eliminarExamenRayoSeleccionado">
+ <summary>
+ Elimina el exámen de rayos actual seleccionado.
+ No elimina en base de datos hasta que el usuario graba la solicitud.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UC_Procedimiento.limpiarFormulario">
+ <summary>
+ Limpia el formulario
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UC_Procedimiento.validarProcedimientosNoRepetidos(System.Windows.Forms.DataGridView,System.Int32)">
+ <summary>
+ Valida que el ingreso a la grilla de procedimientos actuales sea valida.
+ No deben existir dos exámenes con el mismo código.
+ </summary>
+ <param name="sender"></param>
+ <param name="indiceElementoAgregado"></param>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UC_Procedimiento.agregarOQuitarExamenDesdeRecurrentes(Solicitario.Clases_Generales.ClsCombo,System.Windows.Forms.CheckState)">
+ <summary>
+ Agrega o elimina el procedimiento recurrente a los procedimientos solicitados.
+ </summary>
+ <param name="combo">Combo al que se le hizo check o uncheck</param>
+ <param name="checkeado">Si fue checkeado o uncheked</param>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.SolicitudBancoSangreAnalitica._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.SolicitudBancoSangreAnalitica.BuscarExamen">
+ <summary>
+ Busca exámenes dependiendo de la búsqueda ingresada por el usuario
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.SolicitudBancoSangreAnalitica.SeleccionarExamenDeBuscador">
+ <summary>
+ Ingresa el exámen seleccionado a la lista de exámenes actuales.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.SolicitudBancoSangreAnalitica.EliminarExamenSeleccionado">
+ <summary>
+ Elimina el exámen actual seleccionado.
+ No elimina en base de datos hasta que el usuario graba la solicitud.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.SolicitudBancoSangreAnalitica.LimpiarFormulario">
+ <summary>
+ Limpia el formulario
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.SolicitudBancoSangreAnalitica.AgregarOQuitarExamenDesdeRecurrentes(Solicitario.Clases_Generales.ClsCombo,System.Windows.Forms.CheckState)">
+ <summary>
+ Agrega o elimina el exámen recurrente a los exámenes solicitados.
+ </summary>
+ <param name="combo">Combo al que se le hizo check o uncheck</param>
+ <param name="checkeado">Si fue checkeado o uncheked</param>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.SolicitudBancoSangreAnalitica.validarExamenesNoRepetidos(System.Windows.Forms.DataGridView,System.Int32)">
+ <summary>
+ Valida que el ingreso a la grilla de exámenes actuales sea valida.
+ No deben existir dos exámenes con el mismo código.
+ </summary>
+ <param name="sender">La grilla de exámenes actuales.</param>
+ <param name="indiceElementoAgregado">Índice de la fila agregada.</param>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UcBolsasLaboratorio._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UcSolicitudLaboratorio._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UcSolicitudLaboratorio.BuscarExamen">
+ <summary>
+ Busca exámenes dependiendo de la búsqueda ingresada por el usuario
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UcSolicitudLaboratorio.SeleccionarExamenDeBuscador">
+ <summary>
+ Ingresa el exámen seleccionado a la lista de exámenes actuales.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UcSolicitudLaboratorio.EliminarExamenSeleccionado">
+ <summary>
+ Elimina el exámen actual seleccionado.
+ No elimina en base de datos hasta que el usuario graba la solicitud.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UcSolicitudLaboratorio.LimpiarFormulario">
+ <summary>
+ Limpia el formulario
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UcSolicitudLaboratorio.AgregarOQuitarExamenDesdeRecurrentes(Solicitario.Clases_Generales.ClsCombo,System.Windows.Forms.CheckState)">
+ <summary>
+ Agrega o elimina el exámen recurrente a los exámenes solicitados.
+ </summary>
+ <param name="combo">Combo al que se le hizo check o uncheck</param>
+ <param name="checkeado">Si fue checkeado o uncheked</param>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UcSolicitudMicrobiologico._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ExamenesCompraServicio.interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ExamenesCompraServicio._tipoAtencion">
+ <summary>
+ Tipo de atención ('E': 'Urgencias', 'I': 'Hospitalizado', 'O': 'Ambulatorio')
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ExamenesCompraServicio._referenciaEpisodio">
+ <summary>
+ Referencia del episodio. ID SIC para abierta, cuenta para cerrada y DAU para urgencia 
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ExamenesCompraServicio._tipoServicio">
+ <summary>
+ Indica fuente del tipo de Servicio
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ExamenesCompraServicio._servicio">
+ <summary>
+ Servicio o Especialidad fuente de la solicitud
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ExamenesCompraServicio._cama">
+ <summary>
+ Cama o camilla donde descansa el paciente
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ExamenesCompraServicio._numeroPaciente">
+ <summary>
+ Identificador del paciente dueño de la solicitud
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ExamenesCompraServicio._fechaAtencion">
+ <summary>
+ Fecha de la solicitud
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_ExamenesCompraServicio._diagnostico">
+ <summary>
+ Diagnostico asociado a la solicitud
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UC_ExamenesCompraServicio.SeleccionarExamenDeBuscador">
+ <summary>
+ Ingresa el exámen seleccionado a la lista de exámenes actuales.
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:Solicitario.UC_ExamenesCompraServicio.validarExamenesNoRepetidos(System.Windows.Forms.DataGridView,System.Int32)">
+ <summary>
+ Valida que el ingreso a la grilla de exámenes actuales sea valida.
+ No deben existir dos exámenes con el mismo código.
+ </summary>
+ <param name="sender">La grilla de exámenes actuales.</param>
+ <param name="indiceElementoAgregado">Índice de la fila agregada.</param>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_VisorLaboratorio._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="F:Solicitario.UC_VisorSolicitud._interfaz">
+ <summary>
+ Controlador Base de Datos
+ </summary>
+ <remarks></remarks>
+</member>
+</members>
+</doc>

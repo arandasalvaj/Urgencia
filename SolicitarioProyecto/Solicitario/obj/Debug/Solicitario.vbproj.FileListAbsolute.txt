@@ -1,0 +1,191 @@
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.vbproj.AssemblyReference.cache
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_SolicitudPresanestesica.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.FrmTimbre.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_YesNo.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.BtnAgregar.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.BtnAgregarMini.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.BtnBuscar.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.btnEliminar.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.btnEpicrisis.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.BtnGrabar.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.BtnImprimir.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.BtnLimpiar.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.BtnListaEspera.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.BtnReutilizar.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.BtnVademecum.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.ConsentimientoBancoSangre.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.Transfusion.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_BuscarDx.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.ControlesUsuario.Farmacia.RecetaCerrada.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.RecetaExterna.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_Balance_Calorico_Proteico.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_EvaNutri_Ini_Meta.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_RecetaLentes.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_Buscador.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_Pabellon.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_FarmacoUsoOcasional.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_SolicitudProtesis.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.Formularios.BancoDeSangre.DatosAnexos.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.TransfusionGlobulosRojos.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.FRM_BuscarDxInterconsulta.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.FRM_PDFReader.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.Formularios.Imagenologia.DatosAnexosImagenologiaV2.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.ObservacionesComplementarias.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.FRM_BuscarRegistro.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.FRM_HistorialPabellon.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.HibridExclusiveZone.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_ConstanciaGes.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_GesCierre.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_GesExecpcion.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.Formularios.Imagenologia.DatosAnexosEscanner.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.Formularios.Imagenologia.DatosAnexosRadiografia.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.Formularios.Imagenologia.VisorIma.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.ControlesUsuario.Imagenologia.UcVisorImagenes.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.ControlesUsuario.Imagenologia.SolicitudRayos.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_IPDGes.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_MedicamentosRestringidos.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.SolicitudInterconsulta.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_Interconsulta.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_Traslado.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_Consentimiento.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_GestionPreQx.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_Procedimiento.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.FRM_DetalleBancoDeSangre.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.FRM_GenericoGrupoExamenes.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.SolicitudBancoSangreAnalitica.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UcBolsasLaboratorio.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UcSolicitudBiologiaMolecular.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UcSolicitudLaboratorio.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UcSolicitudMicrobiologico.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_ExamenesCompraServicio.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.Resources.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_VisorLaboratorio.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_VisorSolicitud.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.UC_GestionPreQx.es-CL.resources
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.vbproj.GenerateResource.cache
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Formularios_Solicitario.dll.licenses
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\icudt.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\x64\pdfium.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\x86\pdfium.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Formularios_Solicitario.dll.config
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Formularios_Solicitario.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Formularios_Solicitario.pdb
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Formularios_Solicitario.xml
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\es-CL\Formularios_Solicitario.resources.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\itextsharp.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\itextsharp.xmlworker.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Patagames.Pdf.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Patagames.Pdf.WinForms.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Patagames.Pdf.Wpf.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\System.Data.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\System.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\System.Drawing.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\System.Windows.Forms.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\System.Xml.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\System.Xml.Linq.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\itextsharp.xml
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Patagames.Pdf.xml
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Patagames.Pdf.WinForms.xml
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\bin\Debug\Patagames.Pdf.Wpf.xml
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.vbproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\es-CL\Formularios_Solicitario.resources.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Solicitario.vbproj.CopyComplete
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Formularios_Solicitario.dll
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Formularios_Solicitario.xml
+C:\Users\Lenovo\Desktop\SOLICITARIO ACTUALIZADO\Solicitario\obj\Debug\Formularios_Solicitario.pdb
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\icudt.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\x64\pdfium.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\x86\pdfium.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Formularios_Solicitario.dll.config
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Formularios_Solicitario.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Formularios_Solicitario.pdb
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Formularios_Solicitario.xml
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\es-CL\Formularios_Solicitario.resources.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\itextsharp.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\itextsharp.xmlworker.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Patagames.Pdf.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Patagames.Pdf.WinForms.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Patagames.Pdf.Wpf.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\System.Data.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\System.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\System.Drawing.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\System.Windows.Forms.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\System.Xml.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\System.Xml.Linq.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\itextsharp.xml
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Patagames.Pdf.xml
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Patagames.Pdf.WinForms.xml
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\Patagames.Pdf.Wpf.xml
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_SolicitudPresanestesica.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.FrmTimbre.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_YesNo.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.BtnAgregar.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.BtnAgregarMini.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.BtnBuscar.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.btnEliminar.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.btnEpicrisis.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.BtnGrabar.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.BtnImprimir.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.BtnLimpiar.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.BtnListaEspera.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.BtnReutilizar.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.BtnVademecum.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.ConsentimientoBancoSangre.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.Transfusion.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_BuscarDx.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.ControlesUsuario.Farmacia.RecetaCerrada.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.RecetaExterna.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_Balance_Calorico_Proteico.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_EvaNutri_Ini_Meta.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_RecetaLentes.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_Buscador.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_Pabellon.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_FarmacoUsoOcasional.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_SolicitudProtesis.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.Formularios.BancoDeSangre.DatosAnexos.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.TransfusionGlobulosRojos.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.FRM_BuscarDxInterconsulta.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.FRM_PDFReader.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.Formularios.Imagenologia.DatosAnexosImagenologiaV2.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.ObservacionesComplementarias.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.FRM_BuscarRegistro.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.FRM_HistorialPabellon.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.HibridExclusiveZone.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_ConstanciaGes.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_GesCierre.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_GesExecpcion.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.Formularios.Imagenologia.DatosAnexosEscanner.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.Formularios.Imagenologia.DatosAnexosRadiografia.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.Formularios.Imagenologia.VisorIma.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.ControlesUsuario.Imagenologia.UcVisorImagenes.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.ControlesUsuario.Imagenologia.SolicitudRayos.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_IPDGes.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_MedicamentosRestringidos.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.SolicitudInterconsulta.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_Interconsulta.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_Traslado.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_Consentimiento.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_GestionPreQx.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_Procedimiento.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.FRM_DetalleBancoDeSangre.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.FRM_GenericoGrupoExamenes.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.SolicitudBancoSangreAnalitica.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UcBolsasLaboratorio.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UcSolicitudBiologiaMolecular.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UcSolicitudLaboratorio.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UcSolicitudMicrobiologico.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_ExamenesCompraServicio.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.Resources.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_VisorLaboratorio.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_VisorSolicitud.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.UC_GestionPreQx.es-CL.resources
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.vbproj.GenerateResource.cache
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Formularios_Solicitario.dll.licenses
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.vbproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\es-CL\Formularios_Solicitario.resources.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Formularios_Solicitario.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Formularios_Solicitario.xml
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Formularios_Solicitario.pdb
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\bin\Debug\stdole.dll
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.vbproj.CopyComplete
+C:\Users\Lenovo\Desktop\VERSIONES DE SOLICITARIO\V3 Desarrollo\Solicitario\obj\Debug\Solicitario.vbproj.AssemblyReference.cache

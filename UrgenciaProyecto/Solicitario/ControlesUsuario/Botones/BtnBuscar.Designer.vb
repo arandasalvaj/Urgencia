@@ -1,0 +1,57 @@
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+Partial Class BtnBuscar
+    Inherits System.Windows.Forms.UserControl
+
+    'UserControl overrides dispose to clean up the component list.
+    <System.Diagnostics.DebuggerNonUserCode()> _
+    Protected Overrides Sub Dispose(ByVal disposing As Boolean)
+        Try
+            If disposing AndAlso components IsNot Nothing Then
+                components.Dispose()
+            End If
+        Finally
+            MyBase.Dispose(disposing)
+        End Try
+    End Sub
+
+    'Required by the Windows Form Designer
+    Private components As System.ComponentModel.IContainer
+
+    'NOTE: The following procedure is required by the Windows Form Designer
+    'It can be modified using the Windows Form Designer.  
+    'Do not modify it using the code editor.
+    <System.Diagnostics.DebuggerStepThrough()> _
+    Private Sub InitializeComponent()
+        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(BtnBuscar))
+        Me.picBoxBuscar = New System.Windows.Forms.PictureBox
+        CType(Me.picBoxBuscar, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.SuspendLayout()
+        '
+        'picBoxBuscar
+        '
+        Me.picBoxBuscar.AccessibleDescription = "&Grabar"
+        Me.picBoxBuscar.AccessibleName = "&Grabar"
+        Me.picBoxBuscar.BackColor = System.Drawing.Color.Transparent
+        Me.picBoxBuscar.Image = CType(resources.GetObject("picBoxBuscar.Image"), System.Drawing.Image)
+        Me.picBoxBuscar.Location = New System.Drawing.Point(0, 0)
+        Me.picBoxBuscar.Name = "picBoxBuscar"
+        Me.picBoxBuscar.Size = New System.Drawing.Size(32, 32)
+        Me.picBoxBuscar.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
+        Me.picBoxBuscar.TabIndex = 58
+        Me.picBoxBuscar.TabStop = False
+        Me.picBoxBuscar.Tag = "&Grabar"
+        '
+        'BtnBuscar
+        '
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
+        Me.Controls.Add(Me.picBoxBuscar)
+        Me.Name = "BtnBuscar"
+        Me.Size = New System.Drawing.Size(32, 32)
+        CType(Me.picBoxBuscar, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.ResumeLayout(False)
+
+    End Sub
+    Friend WithEvents picBoxBuscar As System.Windows.Forms.PictureBox
+
+End Class

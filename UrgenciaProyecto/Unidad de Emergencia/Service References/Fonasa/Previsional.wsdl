@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:intf="http://certificadorprevisional.fonasa.gov.cl.ws/" xmlns:apachesoap="http://xml.apache.org/xml-soap" xmlns:wsdlsoap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:impl="http://certificadorprevisional.fonasa.gov.cl.ws/" targetNamespace="http://certificadorprevisional.fonasa.gov.cl.ws/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema xmlns="http://www.w3.org/2001/XMLSchema" elementFormDefault="qualified" targetNamespace="http://certificadorprevisional.fonasa.gov.cl.ws/">
+      <xsd:element name="getCertificadoPrevisional">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="query" type="impl:QueryCertificadorPrevisionalTO" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:complexType name="queryTO">
+        <xsd:sequence>
+          <xsd:element name="tipoEmisor" type="xsd:int" />
+          <xsd:element name="tipoUsuario" type="xsd:int" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="QueryCertificadorPrevisionalTO">
+        <xsd:sequence>
+          <xsd:element name="queryTO" type="impl:queryTO" />
+          <xsd:element name="entidad" type="xsd:int" />
+          <xsd:element name="claveEntidad" type="xsd:int" />
+          <xsd:element name="rutBeneficiario" type="xsd:int" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="dgvBeneficiario" type="xsd:string" />
+          <xsd:element name="canal" type="xsd:int" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:element name="getCertificadoPrevisionalResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="getCertificadoPrevisionalResult" type="impl:ReplyCertificadorPrevisionalTO" />
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:complexType name="replyTO">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="1" name="errorM" type="xsd:string" />
+          <xsd:element name="estado" type="xsd:int" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="fecha" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="BeneficiarioTO">
+        <xsd:sequence>
+          <xsd:element name="rutbenef" type="xsd:int" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="dgvbenef" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="nombres" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="apell1" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="apell2" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="fechaNacimiento" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="genero" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="generoDes" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="fechaFallecimiento" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="cdgNacionalidad" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="desNacionalidad" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="direccion" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="cdgRegion" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="desRegion" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="cdgComuna" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="desComuna" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="telefono" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="AfiliadoTO">
+        <xsd:sequence>
+          <xsd:element name="rutafili" type="xsd:int" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="dgvafili" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="nombres" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="apell1" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="apell2" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="fecnac" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="tramo" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="genero" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="generoDes" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="cdgEstado" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="desEstado" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="CargasTO">
+        <xsd:sequence>
+          <xsd:element name="rutcarga" type="xsd:int" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="dgvcarga" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="apell1" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="apell2" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="nombres" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="parentesco" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="fecnac" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="genero" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="generoDes" type="xsd:string" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ArrayOfCargasTO">
+        <xsd:sequence>
+          <xsd:element minOccurs="0" maxOccurs="unbounded" name="item" type="impl:CargasTO" />
+        </xsd:sequence>
+      </xsd:complexType>
+      <xsd:complexType name="ReplyCertificadorPrevisionalTO">
+        <xsd:sequence>
+          <xsd:element name="replyTO" type="impl:replyTO" />
+          <xsd:element name="folio" type="xsd:long" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="codcybl" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="coddesc" type="xsd:string" />
+          <xsd:element name="numeroCarga" type="xsd:int" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="codigoprais" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="descprais" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="cdgIsapre" type="xsd:string" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="desIsapre" type="xsd:string" />
+          <xsd:element name="beneficiarioTO" type="impl:BeneficiarioTO" />
+          <xsd:element name="afiliadoTO" type="impl:AfiliadoTO" />
+          <xsd:element minOccurs="0" maxOccurs="1" name="listCargas" type="impl:ArrayOfCargasTO" />
+        </xsd:sequence>
+      </xsd:complexType>
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="getCertificadoPrevisionalRequest">
+    <wsdl:part name="parameters" element="impl:getCertificadoPrevisional" />
+  </wsdl:message>
+  <wsdl:message name="getCertificadoPrevisionalResponse">
+    <wsdl:part name="parameters" element="impl:getCertificadoPrevisionalResponse" />
+  </wsdl:message>
+  <wsdl:portType name="CertificadorPrevisionalSoap">
+    <wsdl:operation name="getCertificadoPrevisional">
+      <wsdl:input name="getCertificadoPrevisionalRequest" message="impl:getCertificadoPrevisionalRequest" />
+      <wsdl:output name="getCertificadoPrevisionalResponse" message="impl:getCertificadoPrevisionalResponse" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="CertificadorPrevisionalSoapSoapBinding" type="impl:CertificadorPrevisionalSoap">
+    <wsdlsoap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="getCertificadoPrevisional">
+      <wsdlsoap:operation soapAction="http://certificadorprevisional.fonasa.gov.cl.ws/getCertificadoPrevisional" />
+      <wsdl:input name="getCertificadoPrevisionalRequest">
+        <wsdlsoap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output name="getCertificadoPrevisionalResponse">
+        <wsdlsoap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="SONDACertificadoPrevisional">
+    <wsdl:port name="CertificadorPrevisionalSoap" binding="impl:CertificadorPrevisionalSoapSoapBinding">
+      <wsdlsoap:address location="http://ws.fonasa.cl:8080/Certificados/Previsional" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

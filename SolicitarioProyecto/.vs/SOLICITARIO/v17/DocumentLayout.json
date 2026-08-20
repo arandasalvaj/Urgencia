@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CCEE64F6-67A0-40C0-93AF-093C8B6C7EE8}|Solicitario\\Solicitario.vbproj|c:\\users\\lenovo\\desktop\\versiones de solicitario\\v3 desarrollo\\solicitario\\operatorio\\uc_consentimiento.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{CCEE64F6-67A0-40C0-93AF-093C8B6C7EE8}|Solicitario\\Solicitario.vbproj|solutionrelative:solicitario\\operatorio\\uc_consentimiento.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCEE64F6-67A0-40C0-93AF-093C8B6C7EE8}|Solicitario\\Solicitario.vbproj|C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\solicitario\\movimiento pacientes\\solicitudinterconsulta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{CCEE64F6-67A0-40C0-93AF-093C8B6C7EE8}|Solicitario\\Solicitario.vbproj|solutionrelative:solicitario\\movimiento pacientes\\solicitudinterconsulta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCEE64F6-67A0-40C0-93AF-093C8B6C7EE8}|Solicitario\\Solicitario.vbproj|C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\solicitario\\movimiento pacientes\\solicitudinterconsulta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CCEE64F6-67A0-40C0-93AF-093C8B6C7EE8}|Solicitario\\Solicitario.vbproj|solutionrelative:solicitario\\movimiento pacientes\\solicitudinterconsulta.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCEE64F6-67A0-40C0-93AF-093C8B6C7EE8}|Solicitario\\Solicitario.vbproj|C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\solicitario\\clases\\compartido\\cls_controlador.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CCEE64F6-67A0-40C0-93AF-093C8B6C7EE8}|Solicitario\\Solicitario.vbproj|solutionrelative:solicitario\\clases\\compartido\\cls_controlador.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 181,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SolicitudInterconsulta.vb",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\Solicitario\\Movimiento Pacientes\\SolicitudInterconsulta.vb",
+              "RelativeDocumentMoniker": "Solicitario\\Movimiento Pacientes\\SolicitudInterconsulta.vb",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\Solicitario\\Movimiento Pacientes\\SolicitudInterconsulta.vb",
+              "RelativeToolTip": "Solicitario\\Movimiento Pacientes\\SolicitudInterconsulta.vb",
+              "ViewState": "AgIAADsBAAAAAAAAAAAIwE8BAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-19T20:06:48.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SolicitudInterconsulta.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\Solicitario\\Movimiento Pacientes\\SolicitudInterconsulta.vb",
+              "RelativeDocumentMoniker": "Solicitario\\Movimiento Pacientes\\SolicitudInterconsulta.vb",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\Solicitario\\Movimiento Pacientes\\SolicitudInterconsulta.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Solicitario\\Movimiento Pacientes\\SolicitudInterconsulta.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-19T20:06:46.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UC_Consentimiento.vb [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\Solicitario\\Operatorio\\UC_Consentimiento.vb",
+              "RelativeDocumentMoniker": "Solicitario\\Operatorio\\UC_Consentimiento.vb",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\Solicitario\\Operatorio\\UC_Consentimiento.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Solicitario\\Operatorio\\UC_Consentimiento.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-19T20:06:15.351Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CLS_Controlador.vb",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\Solicitario\\Clases\\Compartido\\CLS_Controlador.vb",
+              "RelativeDocumentMoniker": "Solicitario\\Clases\\Compartido\\CLS_Controlador.vb",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\VERSIONES DE SOLICITARIO\\V3 Desarrollo\\Solicitario\\Clases\\Compartido\\CLS_Controlador.vb",
+              "RelativeToolTip": "Solicitario\\Clases\\Compartido\\CLS_Controlador.vb",
+              "ViewState": "AgIAAOIKAAAAAAAAAAD4v/UKAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-12T12:19:54.095Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

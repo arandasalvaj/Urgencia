@@ -1,0 +1,1805 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>9.0.21022</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{F8EB97EE-BE01-4584-91AF-D56C55E7BEFA}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Unidad_de_Emergencia.My.MyApplication</StartupObject>
+    <RootNamespace>Unidad_de_Emergencia</RootNamespace>
+    <AssemblyName>Unidad de Emergencia</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>WindowsForms</MyType>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>C:\Users\Usuario\Documents\PUBLISH\URGENCIA\URG249\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Unc</InstallFrom>
+    <UpdateEnabled>true</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>true</UpdateRequired>
+    <MapFileExtensions>false</MapFileExtensions>
+    <InstallUrl>\\192.168.21.65\Sistemas\Ejecutables\UrgenciaNET\</InstallUrl>
+    <UpdateUrl>\\192.168.21.65\Sistemas\Ejecutables\UrgenciaNET\</UpdateUrl>
+    <PublisherName>Unidad de Emergencia</PublisherName>
+    <MinimumRequiredVersion>1.0.0.249</MinimumRequiredVersion>
+    <ApplicationRevision>250</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Unidad de Emergencia.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Unidad de Emergencia.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>A7CA8CEDCB604B7F422BE60DDB01B003ABE19D80</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>Unidad de Emergencia_2_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Help-red.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Gma.QrCodeNet.Encoding, Version=0.4.0.0, Culture=neutral, PublicKeyToken=e8a75d24b142be49, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\lib\Gma.QrCodeNet.Encoding.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.Comunicacion">
+      <HintPath>..\lib\Interop.Comunicacion.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Comunicacion" />
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Api.vb" />
+    <Compile Include="Nucleo\Logica\CLS_AccidenteEscolar.vb" />
+    <Compile Include="Nucleo\Logica\CLS_AccidenteHogar.vb" />
+    <Compile Include="Nucleo\Logica\CLS_AccidenteTrabajo.vb" />
+    <Compile Include="Nucleo\Logica\CLS_AccidenteTransito.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Alcoholemia.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Anamnesis.vb" />
+    <Compile Include="Nucleo\Logica\CLS_AntecedentesClinicos.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Cie10.vb" />
+    <Compile Include="Nucleo\Logica\CLS_CodigoUser.vb" />
+    <Compile Include="Nucleo\Logica\CLS_ConsentimientoInformado.vb" />
+    <Compile Include="Nucleo\Logica\CLS_DatosPacEsiSinRut.vb" />
+    <Compile Include="Nucleo\Logica\CLS_DatosPacienteEsi.vb" />
+    <Compile Include="Nucleo\Logica\CLS_MapaCamaCamaDetalle.vb" />
+    <Compile Include="Nucleo\Logica\CLS_MapaCamaCamas.vb" />
+    <Compile Include="Nucleo\Logica\CLS_MapaCamaCantidadSalaBloque.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Procedimiento.vb" />
+    <Compile Include="Nucleo\Logica\CLS_RegistroTotal.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Sala.vb" />
+    <Compile Include="Nucleo\Logica\CLS_TiempoAtencionMedica.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_AccidenteBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_AccidenteEscolarBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_AccidenteHogarBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_AccidenteTrabajoBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_AccidenteTransitoBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_AlcoholemiaBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_AtencionUrgenciaBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_Cie10BD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_CodigoUserBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_DatosPacEsiSinRutBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_DatosPacienteEsiBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_DauBD.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Diagnostico.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_PacienteBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_ProcedimientoBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_RegistroBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_RegistroTotalBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_SignosVitalesBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_TiempoAtencionMedicaBD.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_UsuarioBD.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Cama.vb" />
+    <Compile Include="Nucleo\Presentacion\cmbBoxItem.vb" />
+    <Compile Include="Nucleo\Presentacion\FRM_AnularAlta.Designer.vb">
+      <DependentUpon>FRM_AnularAlta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AnularAlta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Atencion.Designer.vb">
+      <DependentUpon>FRM_Atencion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Atencion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AgregarProfesionalConsultor.designer.vb">
+      <DependentUpon>FRM_AgregarProfesionalConsultor.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AgregarProfesionalConsultor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AgregarSignosVitales.Designer.vb">
+      <DependentUpon>FRM_AgregarSignosVitales.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AgregarSignosVitales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Alcoholemia.Designer.vb">
+      <DependentUpon>FRM_Alcoholemia.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Alcoholemia.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AntecedentesClinicos.Designer.vb">
+      <DependentUpon>FRM_AntecedentesClinicos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AntecedentesClinicos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AntecedentesPac.Designer.vb">
+      <DependentUpon>FRM_AntecedentesPac.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AntecedentesPac.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_BloqueoDesbloqueoCam.Designer.vb">
+      <DependentUpon>FRM_BloqueoDesbloqueoCam.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_BloqueoDesbloqueoCam.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_CambiarCorrelativoDau.Designer.vb">
+      <DependentUpon>FRM_CambiarCorrelativoDau.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_CambiarCorrelativoDau.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_CambioCodigoClave.Designer.vb">
+      <DependentUpon>FRM_CambioCodigoClave.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_CambioCodigoClave.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Categorizacion.Designer.vb">
+      <DependentUpon>FRM_Categorizacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Categorizacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Codigo.Designer.vb">
+      <DependentUpon>FRM_Codigo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Codigo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_ConsentimientoInformado.Designer.vb">
+      <DependentUpon>FRM_ConsentimientoInformado.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_ConsentimientoInformado.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_DesbloquearCamillaDau.Designer.vb">
+      <DependentUpon>FRM_DesbloquearCamillaDau.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_DesbloquearCamillaDau.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_DetCategorizacionESI.Designer.vb">
+      <DependentUpon>FRM_DetCategorizacionESI.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_DetCategorizacionESI.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_DetCategorizacionMater.Designer.vb">
+      <DependentUpon>FRM_DetCategorizacionMater.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_DetCategorizacionMater.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Diagnostico.Designer.vb">
+      <DependentUpon>FRM_Diagnostico.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Diagnostico.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_HistorialLab.Designer.vb">
+      <DependentUpon>FRM_HistorialLab.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_HistorialLab.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Hospitalizacion.Designer.vb">
+      <DependentUpon>FRM_Hospitalizacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Hospitalizacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_ImprimirDau.Designer.vb">
+      <DependentUpon>FRM_ImprimirDau.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_ImprimirDau.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_InformesMaternal.Designer.vb">
+      <DependentUpon>FRM_InformesMaternal.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_InformesMaternal.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_IngresoObservacion.Designer.vb">
+      <DependentUpon>FRM_IngresoObservacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_IngresoObservacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_IngresoTiempos.Designer.vb">
+      <DependentUpon>FRM_IngresoTiempos.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_IngresoTiempos.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_LlamadoDemanda.Designer.vb">
+      <DependentUpon>FRM_LlamadoDemanda.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_LlamadoDemanda.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_MotivoDauSinRut.Designer.vb">
+      <DependentUpon>FRM_MotivoDauSinRut.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_MotivoDauSinRut.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Logica\CLS_Accidente.vb" />
+    <Compile Include="Nucleo\Logica\CLS_AtencionUrgencia.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Combo.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Dau.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Registro.vb" />
+    <Compile Include="Nucleo\Logica\CLS_SignosVitales.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_ManejadorSQLServer.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Controlador.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Paciente.vb" />
+    <Compile Include="Nucleo\Persistencia\CLS_ControladorBD.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Tiempo.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Usuario.vb" />
+    <Compile Include="Nucleo\Logica\CLS_Validacion.vb" />
+    <Compile Include="Nucleo\Presentacion\FRM_AccEsco.Designer.vb">
+      <DependentUpon>FRM_AccEsco.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AccEsco.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AccHog.Designer.vb">
+      <DependentUpon>FRM_AccHog.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AccHog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AccTrab.Designer.vb">
+      <DependentUpon>FRM_AccTrab.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AccTrab.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AccTran.Designer.vb">
+      <DependentUpon>FRM_AccTran.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AccTran.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AgregarEstablecimiento.Designer.vb">
+      <DependentUpon>FRM_AgregarEstablecimiento.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AgregarEstablecimiento.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AnularRecepcion.Designer.vb">
+      <DependentUpon>FRM_AnularRecepcion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AnularRecepcion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_EstadosDAU.Designer.vb">
+      <DependentUpon>FRM_EstadosDAU.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_EstadosDAU.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Guardando.Designer.vb">
+      <DependentUpon>FRM_Guardando.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Guardando.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AcercaDe.Designer.vb">
+      <DependentUpon>FRM_AcercaDe.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_AcercaDe.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_BuscaFoliosPorPaciente.Designer.vb">
+      <DependentUpon>FRM_BuscaFoliosPorPaciente.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_BuscaFoliosPorPaciente.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Cargando.Designer.vb">
+      <DependentUpon>FRM_Cargando.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Cargando.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Conexion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Conexion.Designer.vb">
+      <DependentUpon>FRM_Conexion.vb</DependentUpon>
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_DetalleFormulario.Designer.vb">
+      <DependentUpon>FRM_DetalleFormulario.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_DetalleFormulario.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_LlamadoBox.Designer.vb">
+      <DependentUpon>FRM_LlamadoBox.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_LlamadoBox.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Menu.Designer.vb">
+      <DependentUpon>FRM_Menu.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Menu.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_OpcionesInforme.Designer.vb">
+      <DependentUpon>FRM_OpcionesInforme.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_OpcionesInforme.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_PacientesEsperaAtencion.Designer.vb">
+      <DependentUpon>FRM_PacientesEsperaAtencion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_PacientesEsperaAtencion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_PacientesSinRut.Designer.vb">
+      <DependentUpon>FRM_PacientesSinRut.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_PacientesSinRut.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Percapita.Designer.vb">
+      <DependentUpon>FRM_Percapita.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Percapita.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Presentacion.Designer.vb">
+      <DependentUpon>FRM_Presentacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Presentacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Recepcion.Designer.vb">
+      <DependentUpon>FRM_Recepcion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_Recepcion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_RegistroAtencion.Designer.vb">
+      <DependentUpon>FRM_RegistroAtencion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_RegistroAtencion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_UrgConsulta.Designer.vb">
+      <DependentUpon>FRM_UrgConsulta.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_UrgConsulta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_VisorReportes.Designer.vb">
+      <DependentUpon>FRM_VisorReportes.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Nucleo\Presentacion\FRM_VisorReportes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="rem_Cat_hospitalizacion.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rem_Cat_hospitalizacion.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\ACCHOGAR.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ACCHOGAR.RPT</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\ACCINTRA.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ACCINTRA.RPT</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Alcoholemia.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Alcoholemia.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\antecedentes.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>antecedentes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Brazalete.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Brazalete.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\BrazaleteBebe.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BrazaleteBebe.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\BrazaleteBebeHRA.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BrazaleteBebeHRA.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\BrazaleteBebeHRANN1.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BrazaleteBebeHRANN.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\BrazaleteNiño.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BrazaleteNiño.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\BrazaleteNiñoHRA.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BrazaleteNiñoHRA.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Citacion.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Citacion.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Clases\CLS_Reporte.vb" />
+    <Compile Include="Reportes\Clases\CLS_RptBrazalete.vb" />
+    <Compile Include="Reportes\Clases\CLS_RptCitacion.vb" />
+    <Compile Include="Reportes\Clases\CLS_RptConsentimiento.vb" />
+    <Compile Include="Reportes\Clases\CLS_RptDau.vb" />
+    <Compile Include="Reportes\Clases\CLS_RptEntregaTurno.vb" />
+    <Compile Include="Reportes\Clases\CLS_RptGes.vb" />
+    <Compile Include="Reportes\Clases\CLS_RptMesyAnio.vb" />
+    <Compile Include="Reportes\Clases\CLS_RptSolicitudes.vb" />
+    <Compile Include="Reportes\DauCImp.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauCImp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\DauImp.vb">
+      <DependentUpon>DauImp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+    </Compile>
+    <Compile Include="Reportes\DauPImp1.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauPImp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\DauPImpAdmision.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauPImpAdmision.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\DauPImpNea.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauPImpNea.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\detalleCat.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>detalleCat.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\rem_cat_etareo.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rem_cat_etareo.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\rem_Cat_urgencia.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>rem_Cat_urgencia.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RepMejillones\DauImpMejillones.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauImpMejillones.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RepMejillones\DauPImpMejillones.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauPImpMejillones.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RepTaltal\DauImpTaltal.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauImpTaltal.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RepTaltal\DauPImpTaltal.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauPImpTaltal.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_Comprobante_Consentimiento_Informado.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_Comprobante_Consentimiento_Informado.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_Consentimiento.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_Consentimiento.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_ConstanciaGes.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_ConstanciaGes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_EntregaTurno.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_EntregaTurno.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_EntregaTurno_copia.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_EntregaTurno_copia.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_ListadoPacientes.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_ListadoPacientes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\Rpt_nomina_alcoholemia.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Rpt_nomina_alcoholemia.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_QR.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_QR.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_Receta_A.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_Receta_A.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_SolicitudCentroApoyo.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_SolicitudCentroApoyo.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_SolicitudDiagnostico.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_SolicitudDiagnostico.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_Solicitudes.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_Solicitudes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\signosVitales_v2.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>signosVitales_v2.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\_anamnesis.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>_anamnesis.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\_RPT_Solicitudes.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>_RPT_Solicitudes.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\ticket_ingreso.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ticket_ingreso.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\_diagnosticos.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>_diagnosticos.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\_examen.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>_examen.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\_signosVitales.vb">
+      <DependentUpon>_signosVitales.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reportes\Dau.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Dau.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\DauComp.rptres.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauComp.rptres.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\DauComp.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DauComp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\_DauPImp.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>_DauPImp.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\diagnosticos.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>diagnosticos.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\examenesLab.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>examenesLab.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\examenesRad.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>examenesRad.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RESURG.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RESURG.RPT</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_ATENCIONGECA.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_ATENCIONGECA.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\RPT_INSUMOSDAU.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>RPT_INSUMOSDAU.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\signosVitales.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>signosVitales.rpt</DependentUpon>
+    </Compile>
+    <Compile Include="Reportes\tratamiento.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>tratamiento.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\_tratamiento.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>_tratamiento.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reportes\__signosVitales.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>__signosVitales.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="signosVitalesDos.vb">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AnularAlta.resx">
+      <DependentUpon>FRM_AnularAlta.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Atencion.resx">
+      <DependentUpon>FRM_Atencion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AccEsco.resx">
+      <DependentUpon>FRM_AccEsco.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AccHog.resx">
+      <DependentUpon>FRM_AccHog.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AccTrab.resx">
+      <DependentUpon>FRM_AccTrab.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AccTran.resx">
+      <DependentUpon>FRM_AccTran.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AgregarEstablecimiento.resx">
+      <DependentUpon>FRM_AgregarEstablecimiento.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AgregarProfesionalConsultor.resx">
+      <DependentUpon>FRM_AgregarProfesionalConsultor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AgregarSignosVitales.resx">
+      <DependentUpon>FRM_AgregarSignosVitales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Alcoholemia.resx">
+      <DependentUpon>FRM_Alcoholemia.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AntecedentesClinicos.resx">
+      <DependentUpon>FRM_AntecedentesClinicos.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AntecedentesPac.resx">
+      <DependentUpon>FRM_AntecedentesPac.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AnularRecepcion.resx">
+      <DependentUpon>FRM_AnularRecepcion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_BloqueoDesbloqueoCam.resx">
+      <DependentUpon>FRM_BloqueoDesbloqueoCam.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_CambiarCorrelativoDau.resx">
+      <DependentUpon>FRM_CambiarCorrelativoDau.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_CambioCodigoClave.resx">
+      <DependentUpon>FRM_CambioCodigoClave.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Categorizacion.resx">
+      <DependentUpon>FRM_Categorizacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Codigo.resx">
+      <DependentUpon>FRM_Codigo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_ConsentimientoInformado.resx">
+      <DependentUpon>FRM_ConsentimientoInformado.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_DesbloquearCamillaDau.resx">
+      <DependentUpon>FRM_DesbloquearCamillaDau.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_DetCategorizacionESI.resx">
+      <DependentUpon>FRM_DetCategorizacionESI.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_DetCategorizacionMater.resx">
+      <DependentUpon>FRM_DetCategorizacionMater.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Diagnostico.resx">
+      <DependentUpon>FRM_Diagnostico.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_EstadosDAU.resx">
+      <DependentUpon>FRM_EstadosDAU.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Guardando.resx">
+      <DependentUpon>FRM_Guardando.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_AcercaDe.resx">
+      <DependentUpon>FRM_AcercaDe.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_BuscaFoliosPorPaciente.resx">
+      <DependentUpon>FRM_BuscaFoliosPorPaciente.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Cargando.resx">
+      <DependentUpon>FRM_Cargando.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Conexion.resx">
+      <DependentUpon>FRM_Conexion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_DetalleFormulario.resx">
+      <DependentUpon>FRM_DetalleFormulario.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_HistorialLab.resx">
+      <DependentUpon>FRM_HistorialLab.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Hospitalizacion.resx">
+      <DependentUpon>FRM_Hospitalizacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_ImprimirDau.resx">
+      <DependentUpon>FRM_ImprimirDau.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_InformesMaternal.resx">
+      <DependentUpon>FRM_InformesMaternal.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_IngresoObservacion.resx">
+      <DependentUpon>FRM_IngresoObservacion.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_IngresoTiempos.resx">
+      <DependentUpon>FRM_IngresoTiempos.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_LlamadoBox.resx">
+      <DependentUpon>FRM_LlamadoBox.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_LlamadoDemanda.resx">
+      <DependentUpon>FRM_LlamadoDemanda.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Menu.resx">
+      <DependentUpon>FRM_Menu.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_MotivoDauSinRut.resx">
+      <DependentUpon>FRM_MotivoDauSinRut.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_OpcionesInforme.resx">
+      <DependentUpon>FRM_OpcionesInforme.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_PacientesEsperaAtencion.resx">
+      <DependentUpon>FRM_PacientesEsperaAtencion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_PacientesSinRut.resx">
+      <DependentUpon>FRM_PacientesSinRut.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Percapita.resx">
+      <DependentUpon>FRM_Percapita.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Presentacion.resx">
+      <DependentUpon>FRM_Presentacion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_Recepcion.resx">
+      <DependentUpon>FRM_Recepcion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_RegistroAtencion.resx">
+      <DependentUpon>FRM_RegistroAtencion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_UrgConsulta.resx">
+      <DependentUpon>FRM_UrgConsulta.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Nucleo\Presentacion\FRM_VisorReportes.resx">
+      <DependentUpon>FRM_VisorReportes.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="rem_Cat_hospitalizacion.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rem_Cat_hospitalizacion.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\ACCHOGAR.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ACCHOGAR.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\ACCINTRA.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ACCINTRA.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Alcoholemia.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Alcoholemia.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\antecedentes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>antecedentes.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Brazalete.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Brazalete.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\BrazaleteBebe.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BrazaleteBebe.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\BrazaleteBebeHRA.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BrazaleteBebeHRA.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\BrazaleteBebeHRANN.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BrazaleteBebeHRANN1.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\BrazaleteNiño.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BrazaleteNiño.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\BrazaleteNiñoHRA.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BrazaleteNiñoHRA.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Citacion.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Citacion.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\DauCImp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauCImp.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\DauImp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauImp.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\DauPImp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauPImp1.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\DauPImpAdmision.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauPImpAdmision.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\DauPImpNea.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauPImpNea.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\detalleCat.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>detalleCat.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\rem_cat_etareo.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rem_cat_etareo.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\rem_Cat_urgencia.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rem_Cat_urgencia.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RepMejillones\DauImpMejillones.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauImpMejillones.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RepMejillones\DauPImpMejillones.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauPImpMejillones.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RepTaltal\DauImpTaltal.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauImpTaltal.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RepTaltal\DauPImpTaltal.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauPImpTaltal.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_Consentimiento.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_Consentimiento.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_ConstanciaGes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_ConstanciaGes.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_EntregaTurno.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_EntregaTurno.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_EntregaTurno_copia.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_EntregaTurno_copia.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_ListadoPacientes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_ListadoPacientes.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Rpt_nomina_alcoholemia.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Rpt_nomina_alcoholemia.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_QR.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_QR.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_Receta_A.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_Receta_A.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_SolicitudCentroApoyo.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_SolicitudCentroApoyo.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_SolicitudDiagnostico.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_SolicitudDiagnostico.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_Solicitudes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_Solicitudes.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\signosVitales_v2.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>signosVitales_v2.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\_anamnesis.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>_anamnesis.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\_RPT_Solicitudes.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>_RPT_Solicitudes.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\ticket_ingreso.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ticket_ingreso.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\_diagnosticos.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>_diagnosticos.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\_examen.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>_examen.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\_signosVitales.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>_signosVitales.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\Dau.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Dau.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\DauComp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauComp.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\DauComp.rptres.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>DauComp.rptres.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\_DauPImp.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>_DauPImp.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\diagnosticos.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>diagnosticos.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\examenesLab.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>examenesLab.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\examenesRad.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>examenesRad.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RESURG.RPT">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RESURG.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_ATENCIONGECA.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_ATENCIONGECA.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\RPT_INSUMOSDAU.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_INSUMOSDAU.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\signosVitales.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>signosVitales.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\tratamiento.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>tratamiento.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\_tratamiento.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>_tratamiento.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reportes\__signosVitales.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>__signosVitales.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <EmbeddedResource Include="Reportes\RPT_Comprobante_Consentimiento_Informado.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>RPT_Comprobante_Consentimiento_Informado.vb</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Reportes\CrystalReport1.mht" />
+    <None Include="Reportes\CrystalReport2.mht" />
+    <None Include="Reportes\RPT_Test.mht" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\occhealth_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\emergency_icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\emergencia_icono.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ambulance_icon.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fondo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\guardar.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\guardar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\borrar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\imprimir.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clipbrd.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Pac.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\NOTE03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\028.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TRFFC17.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\HANDL02C.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\MARKER_2_16x16x4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\desanular_2_16x16x4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\ver_1_32x32x4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\door_out.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Ok.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\48x48-exit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Exit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Snowe2.1 Icon 38.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Snowe2.1 Icon 37.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\kfloppy.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\filesave.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fileopen.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fileprint.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mail_new.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\filenew.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientData.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\FirstAidKit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientFile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PrinterSettings.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Prescription.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\New.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Select.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit_add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit_add1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit_remove.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TestTubes.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1341374793_laboratory.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1341374900_laboratory.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\search1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\button_cancel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DoctorMale.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1341377455_beer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\view_bottom.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\edit1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\reload.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DoctorFemale.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\filenew1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cell_edit.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cargando.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\cargando1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loading_bar.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\acc_casa.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\acc_escolar.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\acc_trabajo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\acc_trafico.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\establecimiento.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\foto_pac.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1rightarrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\DefinedParameters.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Vial-Pills.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Hospital Red.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\excel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\excel_icon1.png.pagespeed.ce.M4FNl8ROgQ.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Archive.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientMale.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\PatientFemale.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wh_txt.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\01_adulto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\03_pediatria.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\02_maternal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\04_especial.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo_minsal.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\logo_minsal1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\arrow.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\XRay.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\delete_user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Help-red.ico" />
+    <Content Include="Nucleo\Presentacion\cancel-16.png" />
+    <Content Include="Resources\hospital-2-128 %281%29.png" />
+    <Content Include="Resources\hospital-2-128.png" />
+    <Content Include="Resources\hospital-2-32 %281%29.png" />
+    <Content Include="Resources\hospital-2-32.png" />
+    <Content Include="Resources\hospital-2-48 %281%29.png" />
+    <Content Include="Resources\hospital-2-48.png" />
+    <Content Include="Resources\hospital-2-64 %281%29.png" />
+    <Content Include="Resources\hospital-2-64.png" />
+    <Content Include="Resources\hotel-24 %281%29.png" />
+    <Content Include="Nucleo\Presentacion\key-16.png" />
+    <Content Include="Resources\1475771937_web.png" />
+    <Content Include="Resources\1475772019_5344_-_Internet_Explorer.png" />
+    <Content Include="Resources\1475772037_5381_-_Web.png" />
+    <Content Include="Resources\1475772073_www_page.png" />
+    <Content Include="Resources\1475772097_www.png" />
+    <Content Include="Resources\1leftarrow.png" />
+    <Content Include="Resources\accept.png" />
+    <Content Include="Resources\archexcel.ico" />
+    <Content Include="Resources\cancel-16.png" />
+    <Content Include="Resources\categorize-16.ico" />
+    <Content Include="Resources\close-window-16.png" />
+    <Content Include="Resources\code-16.ico" />
+    <Content Include="Resources\comments-16.ico" />
+    <Content Include="Resources\doctor-2-24.png" />
+    <Content Include="Resources\doctor-2-32.png" />
+    <Content Include="Resources\doctor-suitecase-24.png" />
+    <Content Include="Resources\excel24_e.png" />
+    <Content Include="Resources\exit-16.png" />
+    <Content Include="Resources\Fonasa.png" />
+    <None Include="Resources\tooltip.gif" />
+    <None Include="Resources\tooltip.png" />
+    <Content Include="Resources\hotel-16.ico" />
+    <Content Include="Resources\hotel-24 %282%29.png" />
+    <Content Include="Resources\hotel-32 %281%29.png" />
+    <Content Include="Resources\key-16.ico" />
+    <Content Include="Resources\key-16.png" />
+    <Content Include="Resources\key-24.png" />
+    <Content Include="Resources\letter-c-16.ico" />
+    <Content Include="Resources\letter-c-24.png" />
+    <Content Include="Resources\lock-4-16.png" />
+    <Content Include="Resources\lock-5-16.png" />
+    <Content Include="Resources\lock-5-24.png" />
+    <Content Include="Resources\lock-5-32.png" />
+    <Content Include="Resources\lock-5-48.png" />
+    <Content Include="Resources\make-dicision-32.png" />
+    <Content Include="Resources\minus-32.png" />
+    <Content Include="Resources\ok-16.png" />
+    <Content Include="Resources\paper-16.ico" />
+    <Content Include="Resources\printer-16.png" />
+    <Content Include="Resources\printer-24.png" />
+    <Content Include="Resources\printer-32.png" />
+    <Content Include="Resources\save-16%281%29.png" />
+    <Content Include="Resources\save-24 %281%29.png" />
+    <Content Include="Resources\save-32.png" />
+    <Content Include="Resources\star-8-16.png" />
+    <Content Include="Resources\time-8-16.ico" />
+    <Content Include="Resources\time-8-24.png" />
+    <Content Include="Resources\update_progress1.gif" />
+    <None Include="Resources\Refrigerator-icon.png" />
+    <None Include="Resources\refri.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <PublishFile Include="Gma.QrCodeNet.Encoding">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Help-red.ico">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.ReportViewer.DataVisualization">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Microsoft.ReportViewer.ProcessingObjectModel">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+    <PublishFile Include="Resources\accept.png">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="Resources\archexcel.ico">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="Resources\Fonasa.png">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="Resources\star-8-16.png">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="Resources\update_progress1.gif">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>File</FileType>
+    </PublishFile>
+    <PublishFile Include="ShockwaveFlashObjects">
+      <Visible>False</Visible>
+      <Group>
+      </Group>
+      <TargetPath>
+      </TargetPath>
+      <PublishState>Include</PublishState>
+      <IncludeHash>True</IncludeHash>
+      <FileType>Assembly</FileType>
+    </PublishFile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Manual\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CrystalReports.Engine">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.FlashControlV71">
+      <Version>13.0.3500</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.ClientDoc">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.CommLayer">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.CommonObjectModel">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.Controllers">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.CubeDefModel">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.DataDefModel">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.DataSetConversion">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.ObjectFactory">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.Prompting">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.ReportDefModel">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportAppServer.XmlSerialize">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.ReportSource">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.Shared">
+      <Version>13.0.3501</Version>
+    </PackageReference>
+    <PackageReference Include="CrystalReports.Windows.Forms">
+      <Version>13.0.3500</Version>
+    </PackageReference>
+    <PackageReference Include="log4net">
+      <Version>1.2.10</Version>
+    </PackageReference>
+    <PackageReference Include="Microsoft.Office.Interop.Excel">
+      <Version>14.0.0.1</Version>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Solicitario\Solicitario.vbproj">
+      <Project>{ccee64f6-67a0-40c0-93af-093c8b6c7ee8}</Project>
+      <Name>Solicitario</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

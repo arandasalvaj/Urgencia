@@ -1,0 +1,125 @@
+    Public Function getBloques() As Dictionary(Of String, String)
+        Dim retorno As New Dictionary(Of String, String)
+        conec.Conectar_Sin_Datos()
+        comando = conec.CrearComando("BD_ENTI_CORPORATIVA..ATC_GetBloque")
+        Try
+            reader = comando.ExecuteReader
+            While reader.Read
+                retorno.Add(reader("TAB_Codigo"), reader("TAB_Descripcion"))
+            End While
+            conec.Cerrar_Conexion()
+
+        Catch ex As Exception
+            conec.Cerrar_Conexion()
+            MessageBox.Show(ex.Message, "Información del sistema", _
+                MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+        Return retorno
+    End Function
+
+
+    Public Function getPisoXBloques(ByVal codBloque As String) As Dictionary(Of String, String)
+        Dim retorno As New Dictionary(Of String, String)
+        conec.Conectar_Sin_Datos()
+        comando = conec.CrearComando("BD_ENTI_CORPORATIVA..IND_CAM_Ubicaciones")
+        comando.Parameters.Add(New SqlParameter("@Codigo", codBloque))
+        Try
+            reader = comando.ExecuteReader
+            While reader.Read
+                retorno.Add(reader("TAB_CodigoPiso"), reader("TAB_DescripcionPiso"))
+            End While
+            conec.Cerrar_Conexion()
+
+        Catch ex As Exception
+            conec.Cerrar_Conexion()
+            MessageBox.Show(ex.Message, "Información del sistema", _
+                MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+        Return retorno
+    End Function
+
+    Public Function buscarCantidadSalaBloque(ByVal codBloque As String, ByVal codPiso As String) _
+        As List(Of CLS_MapaCamaCantidadSalaBloque)
+
+        Dim retorno As New List(Of CLS_MapaCamaCantidadSalaBloque)
+        conec.Conectar_Sin_Datos()
+        comando = conec.CrearComando("BD_ENTI_CORPORATIVA..IND_CAM_BuscarCantSalaBloque")
+        comando.Parameters.Add(New SqlParameter("@Bloque", codBloque))
+        comando.Parameters.Add(New SqlParameter("@Piso", codPiso))
+        Try
+            reader = comando.ExecuteReader
+            While reader.Read
+                retorno.Add(New CLS_MapaCamaCantidadSalaBloque( _
+                            reader("SER_OBJ_NumPieza"), reader("IND_CAM_Tipo")))
+            End While
+            conec.Cerrar_Conexion()
+
+        Catch ex As Exception
+            conec.Cerrar_Conexion()
+            MessageBox.Show(ex.Message, "Información del sistema", _
+                MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+        Return retorno
+    End Function
+
+    Public Function getCantidadCamasSalasBloque(ByVal codBloque As String, ByVal codPiso As String) _
+        As Integer
+
+        Dim retorno As Integer
+        conec.Conectar_Sin_Datos()
+        comando = conec.CrearComando("BD_ENTI_CORPORATIVA..IND_CAM_GetCantSalaBloque")
+        comando.Parameters.Add(New SqlParameter("@Bloque", codBloque))
+        comando.Parameters.Add(New SqlParameter("@Piso", codPiso))
+        Try
+            reader = comando.ExecuteReader
+            While reader.Read
+                retorno = reader("cantidad")
+            End While
+            conec.Cerrar_Conexion()
+
+        Catch ex As Exception
+            conec.Cerrar_Conexion()
+            MessageBox.Show(ex.Message, "Información del sistema", _
+                MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+        Return retorno
+    End Function
+
+    Public Function getCamas(ByVal codBloque As String, ByVal codPiso As String, ByVal sala As String) _
+        As List(Of CLS_MapaCamaCamas)
+        Dim retorno As New List(Of CLS_MapaCamaCamas)
+        conec.Conectar_Sin_Datos()
+        comando = conec.CrearComando("BD_ENTI_CORPORATIVA..IND_CAM_BuscarCamaSala")
+        comando.Parameters.Add(New SqlParameter("@bloque", codBloque))
+        comando.Parameters.Add(New SqlParameter("@piso", codPiso))
+        comando.Parameters.Add(New SqlParameter("@sala", sala))
+        Try
+            reader = comando.ExecuteReader
+            While reader.Read
+                retorno.Add( _
+                    New CLS_MapaCamaCamas( _
+                            reader("SER_OBJ_Codigo"), _
+                            reader("SER_OBJ_Descripcio"), _
+                            reader("SER_OBJ_Estado"), _
+                            reader("SER_OBJ_Ubicacion"), _
+                            reader("SER_REC_Tipo"), _
+                            reader("SER_OBJ_Sexo"), _
+                            reader("SER_OBJ_NumPieza"), _
+                            reader("SER_SER_Codigo"), _
+                            reader("SER_OBJ_TipoCama"), _
+                            reader("SER_OBJ_CausaNoDisp"), _
+                            reader("SER_ESP_Codigo"), _
+                            reader("Cantidad") _
+                        ) _
+                )
+
+            End While
+            conec.Cerrar_Conexion()
+
+        Catch ex As Exception
+            conec.Cerrar_Conexion()
+            MessageBox.Show(ex.Message, "Información del sistema", _
+                MessageBoxButtons.OK, MessageBoxIcon.Error)
+        End Try
+        Return retorno
+    End Function

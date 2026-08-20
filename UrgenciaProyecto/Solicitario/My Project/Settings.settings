@@ -1,0 +1,39 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="My" GeneratedClassName="MySettings" UseMySettingsClassName="true">
+  <Profiles />
+  <Settings>
+    <Setting Name="ambientePruebas" Type="System.Boolean" Scope="Application">
+      <Value Profile="(Default)">False</Value>
+    </Setting>
+    <Setting Name="usuario" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">olara</Value>
+    </Setting>
+    <Setting Name="password" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">olara</Value>
+    </Setting>
+    <Setting Name="servidor" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">10.6.29.64\COLOSO</Value>
+    </Setting>
+    <Setting Name="tipoAtencion" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">O</Value>
+    </Setting>
+    <Setting Name="tipoServicio" Type="System.Int32" Scope="Application">
+      <Value Profile="(Default)">1</Value>
+    </Setting>
+    <Setting Name="Servicio" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">0001-01</Value>
+    </Setting>
+    <Setting Name="Diagnostico" Type="System.String" Scope="Application">
+      <Value Profile="(Default)">test</Value>
+    </Setting>
+    <Setting Name="fechaAtencion" Type="System.DateTime" Scope="Application">
+      <Value Profile="(Default)">12/23/2016 13:14:00</Value>
+    </Setting>
+    <Setting Name="referenciaEpisodio" Type="System.String" Scope="Application">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="ex" Type="System.String" Scope="User">
+      <Value Profile="(Default)">document</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

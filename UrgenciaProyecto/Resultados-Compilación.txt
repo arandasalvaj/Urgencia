@@ -1,0 +1,23 @@
+﻿1>------ Operación Compilar iniciada: proyecto: Solicitario, configuración: Debug Any CPU ------
+1>  Solicitario -> C:\Users\Usuario\source\repos\solicitario5\Solicitario\bin\Debug\Formularios_Solicitario.dll
+2>------ Operación Compilar iniciada: proyecto: Unidad de Emergencia, configuración: Debug x86 ------
+2>C:\Users\Usuario\Documents\Source\Repos\UnidadEmergencia\Unidad de Emergencia\Nucleo\Logica\CLS_Ftp.vb(69,5): warning BC42353: La función 'getSizeFile' no devuelve un valor en todas las rutas de acceso de código. ¿Falta alguna instrucción 'Return'?
+2>C:\Users\Usuario\Documents\Source\Repos\UnidadEmergencia\Unidad de Emergencia\Nucleo\Persistencia\CLS_ControladorBD.vb(249,5): warning BC42105: La función 'BuscarTipoFuncionario' no devuelve un valor en todas las rutas de acceso de código. Puede producirse una excepción de referencia NULL en tiempo de ejecución cuando se use el resultado.
+2>C:\Users\Usuario\Documents\Source\Repos\UnidadEmergencia\Unidad de Emergencia\Nucleo\Persistencia\CLS_ControladorBD.vb(2983,32): warning BC42104: La variable 'titulo' se usa antes de que se le haya asignado un valor. Podría darse una excepción de referencia NULL en tiempo de ejecución.
+2>C:\Users\Usuario\Documents\Source\Repos\UnidadEmergencia\Unidad de Emergencia\Nucleo\Persistencia\CLS_ControladorBD.vb(7001,5): warning BC42353: La función 'getNow' no devuelve un valor en todas las rutas de acceso de código. ¿Falta alguna instrucción 'Return'?
+2>C:\Users\Usuario\Documents\Source\Repos\UnidadEmergencia\Unidad de Emergencia\Nucleo\Presentacion\FRM_RegistroAtencion.vb(2791,5): warning BC42353: La función 'ExisteDatoEnGrid' no devuelve un valor en todas las rutas de acceso de código. ¿Falta alguna instrucción 'Return'?
+2>C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\Microsoft.Common.CurrentVersion.targets(3981,5): warning MSB3331: No se pudieron aplicar las propiedades de publicación para el elemento "microsoft.reportviewer.datavisualization".
+2>C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\Microsoft.Common.CurrentVersion.targets(3981,5): warning MSB3331: No se pudieron aplicar las propiedades de publicación para el elemento "microsoft.reportviewer.processingobjectmodel".
+2>C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\Microsoft.Common.CurrentVersion.targets(3863,5): warning MSB3178: Se especificó el ensamblado 'Ext\Patagames.Pdf.WinForms.dll' incorrectamente como un archivo.
+2>C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\Microsoft.Common.CurrentVersion.targets(3863,5): warning MSB3178: Se especificó el ensamblado 'Ext\Patagames.Pdf.Wpf.dll' incorrectamente como un archivo.
+2>C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\Microsoft.Common.CurrentVersion.targets(3863,5): warning MSB3178: Se especificó el ensamblado 'Ext\Patagames.Pdf.dll' incorrectamente como un archivo.
+2>C:\Program Files (x86)\Microsoft Visual Studio\2017\Professional\MSBuild\15.0\Bin\Microsoft.Common.CurrentVersion.targets(3863,5): warning MSB3187: El ensamblado al que se hace referencia 'C:\WINDOWS\assembly\GAC_64\log4net\1.2.10.0__692fbea5521e1304\log4net.dll' se aplica a un procesador diferente del de la aplicación.
+2>  Unidad de Emergencia -> C:\Users\Usuario\Documents\Source\Repos\UnidadEmergencia\Unidad de Emergencia\bin\Debug\Unidad de Emergencia.exe
+Compilando Unidad de Emergencia...
+3>------ Publicación iniciada: proyecto: Unidad de Emergencia, configuración: Debug x86 ------
+Conectando con 'C:\Users\Usuario\Documents\PUBLISH\URGENCIA\URG_16.0.6.6\'...
+Publicando archivos...
+Publicación correcta.
+\\192.168.21.65\Sistemas\Ejecutables\UrgenciaNET\
+========== Compilar: 2 correctos, 0 incorrectos, 0 actualizados, 0 omitidos ==========
+========== Publicación: 1 procesados, 0 no procesados, 0 omitidos ==========
